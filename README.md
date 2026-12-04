@@ -3,9 +3,10 @@
 <!-- ![Project Status](https://img.shields.io/badge/status-stable-brightgreen)
 ![Test Coverage](https://img.shields.io/badge/coverage-0%-critical) -->
 
-> This repository was archived as I've continue creating new versions of my note taking app
+> ℹ️ This repository was archived as I've continue creating new versions of my note taking app
 > Currently it is in v4 [Royal Palace](https://royal-palace.jimynicanor.com) and
 > you can read the evolucion on my blog:
+>
 > - v1: [My Journey Building a Simple Note-Taking App](https://jimynicanor.com/blog/projects/simple-notes?utm_source=gh&utm_medium=pos)
 > - v2: [See the big picture to implement Palace App | Note-taking app v2](https://jimynicanor.com/blog/projects/palace-app?utm_source=gh&utm_medium=pos)
 > - v3: [Break the status quo to implement Royal Palace | Note-taking app v3](https://jimynicanor.com/blog/projects/royal-palace?utm_source=gh&utm_medium=pos)
