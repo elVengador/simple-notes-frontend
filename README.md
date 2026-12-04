@@ -1,6 +1,6 @@
 ## Simple Notes - Frontend
 
-> ℹ️ This repository was archived as I've continue creating new versions of my note taking app
+> ℹ️ This repository was archived as I've continue creating new versions of my note taking app.
 > Currently it is in v4 [Royal Palace](https://royal-palace.jimynicanor.com) and
 > you can read the evolucion on my blog:
 >
@@ -12,7 +12,7 @@
 
 ![preview](public/screenshots/screenshot.jpg)
 
-Backend repository is here: https://github.com/elVengador/simple-notes-backend
+Backend repo: https://github.com/elVengador/simple-notes-backend
 
 **This personal project was initiated in early 2021 to showcase the skills and implementations I had at that time.** It's a simple note app organized by tags. While not actively supported, it reflects my past abilities.
 
